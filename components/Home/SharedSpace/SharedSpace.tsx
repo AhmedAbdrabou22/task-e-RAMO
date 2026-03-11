@@ -17,7 +17,7 @@ const SharedSpace = () => {
     return (
 
         <>
-            <div style={{marginBottom:"-120px",marginTop:"100px"}}>
+            <div style={{marginBottom:"-100px",marginTop:"100px",zIndex:100}}>
                 <WorkspaceTabs />
             </div>
 
