@@ -1,0 +1,540 @@
+/* ===== Pricing Section ===== */
+
+.pricing-section {
+    padding: 80px 5%;
+    max-width: 1300px;
+    margin: 0 auto;
+    background-color: var(--color-bg-page);
+}
+
+/* ===== Header ===== */
+.pricing-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.pricing-label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--color-text-tertiary);
+    font-family: 'Segoe UI', sans-serif;
+    margin-bottom: 12px;
+}
+
+.pricing-header h2 {
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    font-weight: 900;
+    color: var(--color-text-primary);
+    font-family: 'Georgia', serif;
+    margin: 0 0 14px 0;
+    line-height: 1.15;
+}
+
+.pricing-header p {
+    font-size: clamp(0.88rem, 1.4vw, 0.97rem);
+    color: var(--color-text-secondary);
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.7;
+    max-width: 520px;
+    margin: 0 auto 28px;
+}
+
+/* ===== Toggle ===== */
+.pricing-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    font-size: 0.95rem;
+    font-family: 'Segoe UI', sans-serif;
+    color: var(--color-text-primary);
+    font-weight: 500;
+    margin-bottom: 48px;
+}
+
+.toggle-switch {
+    position: relative;
+    width: 52px;
+    height: 28px;
+    cursor: pointer;
+}
+
+.toggle-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+    position: absolute;
+}
+
+.toggle-track {
+    position: absolute;
+    inset: 0;
+    background: var(--color-primary);
+    border-radius: 999px;
+    transition: background 0.25s ease;
+}
+
+.toggle-thumb {
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 22px;
+    height: 22px;
+    background: #fff;
+    border-radius: 50%;
+    transition: transform 0.25s ease;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+}
+
+.toggle-switch input:checked ~ .toggle-track {
+    background: var(--color-primary);
+}
+
+.toggle-switch input:checked ~ .toggle-thumb {
+    transform: translateX(24px);
+}
+
+/* ===== Body: Sidebar + Cards ===== */
+.pricing-body {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 32px;
+    align-items: start;
+}
+
+/* ===== Sidebar ===== */
+.pricing-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sidebar-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    font-family: 'Segoe UI', sans-serif;
+    margin-bottom: 6px;
+    line-height: 1.4;
+}
+
+.sidebar-tab {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 16px;
+    border-radius: 10px;
+    background: var(--color-bg-muted);
+    border: none;
+    cursor: pointer;
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: var(--color-text-dark);
+    font-family: 'Segoe UI', sans-serif;
+    transition: background 0.2s ease, color 0.2s ease;
+    text-align: left;
+    width: 100%;
+}
+
+.sidebar-tab svg {
+    width: 17px;
+    height: 17px;
+    stroke: var(--color-icon);
+    fill: none;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex-shrink: 0;
+}
+
+.sidebar-tab.active {
+    background: #f5e9d8;
+    color: var(--color-action);
+    font-weight: 600;
+}
+
+.sidebar-tab.active svg {
+    stroke: var(--color-action);
+}
+
+.sidebar-tab:hover:not(.active) {
+    background: var(--color-gray-200);
+}
+
+/* Sidebar Footer */
+.sidebar-footer {
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid var(--color-border-muted);
+}
+
+.sidebar-footer h4 {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    font-family: 'Segoe UI', sans-serif;
+    margin-bottom: 6px;
+}
+
+.sidebar-footer p {
+    font-size: 0.78rem;
+    color: var(--color-text-muted);
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.sidebar-footer-links {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.sidebar-footer-links a,
+.sidebar-footer-links button {
+    font-size: 0.78rem;
+    font-family: 'Segoe UI', sans-serif;
+    color: var(--color-text-dark);
+    font-weight: 600;
+    text-decoration: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 0;
+    transition: color 0.2s ease;
+}
+
+.sidebar-footer-links a svg,
+.sidebar-footer-links button svg {
+    width: 14px;
+    height: 14px;
+    stroke: var(--color-icon);
+    fill: none;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.sidebar-footer-links a:hover,
+.sidebar-footer-links button:hover {
+    color: var(--color-primary);
+}
+
+/* ===== Cards Grid ===== */
+.pricing-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    align-items: start;
+}
+
+/* ===== Single Pricing Card ===== */
+.pricing-card {
+    background: var(--color-bg-page);
+    border: 1.5px solid var(--color-border-muted);
+    border-radius: 18px;
+    padding: 28px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    transition: box-shadow 0.25s ease, transform 0.25s ease;
+    position: relative;
+}
+
+.pricing-card:hover {
+    box-shadow: 0 10px 36px rgba(0,0,0,0.10);
+    transform: translateY(-3px);
+}
+
+.pricing-card.popular {
+    background: var(--color-action);
+    border-color: var(--color-action);
+    color: #fff;
+    padding-top: 16px;
+}
+
+/* Popular Badge */
+.popular-badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 999px;
+    padding: 5px 14px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: #fff;
+    font-family: 'Segoe UI', sans-serif;
+    margin-bottom: 4px;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.popular-badge svg {
+    width: 12px;
+    height: 12px;
+    fill: #fff;
+}
+
+/* Card Icon + Target */
+.card-icon-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.card-icon-box {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: var(--color-bg-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.pricing-card.popular .card-icon-box {
+    background: rgba(255,255,255,0.18);
+}
+
+.card-icon-box svg {
+    width: 24px;
+    height: 24px;
+    stroke: var(--color-action);
+    fill: none;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.pricing-card.popular .card-icon-box svg {
+    stroke: #fff;
+}
+
+.card-target {
+    font-size: 0.78rem;
+    color: var(--color-text-tertiary);
+    font-family: 'Segoe UI', sans-serif;
+    margin-bottom: 2px;
+}
+
+.pricing-card.popular .card-target {
+    color: rgba(255,255,255,0.7);
+}
+
+.card-plan-name {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: var(--color-text-primary);
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+}
+
+.pricing-card.popular .card-plan-name {
+    color: #fff;
+}
+
+/* Description */
+.card-desc {
+    font-size: 0.8rem;
+    color: var(--color-text-muted);
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.55;
+    margin: 0;
+}
+
+.pricing-card.popular .card-desc {
+    color: rgba(255,255,255,0.75);
+}
+
+/* Price */
+.card-price {
+    display: flex;
+    align-items: baseline;
+    gap: 2px;
+}
+
+.card-price .currency {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.card-price .amount {
+    font-size: 2.8rem;
+    font-weight: 900;
+    color: var(--color-text-primary);
+    font-family: 'Georgia', serif;
+    line-height: 1;
+}
+
+.card-price .period {
+    font-size: 0.82rem;
+    color: var(--color-text-tertiary);
+    font-family: 'Segoe UI', sans-serif;
+    margin-left: 4px;
+}
+
+.pricing-card.popular .card-price .currency,
+.pricing-card.popular .card-price .amount {
+    color: #fff;
+}
+
+.pricing-card.popular .card-price .period {
+    color: rgba(255,255,255,0.7);
+}
+
+/* Features */
+.card-features-title {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    font-family: 'Segoe UI', sans-serif;
+    margin-bottom: 10px;
+}
+
+.pricing-card.popular .card-features-title {
+    color: #fff;
+}
+
+.card-features-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card-feature-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.83rem;
+    color: var(--color-text-dark);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.pricing-card.popular .card-feature-item {
+    color: rgba(255,255,255,0.9);
+}
+
+.check-icon {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--color-green-100);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.pricing-card.popular .check-icon {
+    background: rgba(255,255,255,0.2);
+}
+
+.check-icon svg {
+    width: 11px;
+    height: 11px;
+    stroke: var(--color-primary);
+    fill: none;
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.pricing-card.popular .check-icon svg {
+    stroke: #fff;
+}
+
+/* CTA Button */
+.card-cta {
+    margin-top: 8px;
+    width: 100%;
+    padding: 13px;
+    border-radius: 999px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: 'Segoe UI', sans-serif;
+    transition: background 0.22s ease, color 0.22s ease, transform 0.15s ease;
+    border: none;
+}
+
+.card-cta.dark {
+    background: var(--color-action);
+    color: #fff;
+}
+
+.card-cta.dark:hover {
+    background: var(--color-primary-dark);
+    transform: translateY(-1px);
+}
+
+.card-cta.light {
+    background: #fff;
+    color: var(--color-action);
+}
+
+.card-cta.light:hover {
+    background: var(--color-bg-light);
+    transform: translateY(-1px);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+    .pricing-body {
+        grid-template-columns: 1fr;
+    }
+
+    .pricing-sidebar {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 8px;
+        align-items: flex-start;
+    }
+
+    .sidebar-title {
+        width: 100%;
+    }
+
+    .sidebar-tab {
+        width: auto;
+        flex: 0 0 auto;
+    }
+
+    .sidebar-footer {
+        width: 100%;
+    }
+}
+
+@media (max-width: 860px) {
+    .pricing-cards {
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+    }
+}
+
+@media (max-width: 560px) {
+    .pricing-section {
+        padding: 50px 4%;
+    }
+
+    .pricing-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .pricing-card.popular {
+        order: -1;
+    }
+}

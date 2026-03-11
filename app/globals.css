@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+/* global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* shared CSS variables and components */
+:root {
+  /* colors */
+  --color-text-primary: #1a1a1a;
+  --color-text-secondary: #555;
+  --color-text-tertiary: #888;
+
+  --color-primary: #2e5a28;
+  --color-primary-dark: #234820;
+  --color-secondary: #3d7a35;
+  --color-danger: #b94040;
+  --color-action: #365327;
+
+  --color-border-light: #c8d8c2;
+  --color-border-alt: #bfcfbb;
+  --color-border-muted: #efefef;
+
+  --color-bg-light: #f7faf6;
+  --color-bg-light-alt: #fffaf5;
+  --color-bg-muted: #f3f4f6;
+
+  --color-text-dark: #333;
+  --color-text-muted: #777;
+  --color-text-strong: #111;
+  --color-icon: #3d6b3a;
+
+  --color-gray-100: #f3f4f6;
+  --color-gray-200: #f0f0f0;
+  --color-gray-300: #e5e7eb;
+  --color-gray-500: #6b7280;
+  --color-green-100: #d1fae5;
+  --color-green-400: #34d399;
+  --color-green-600: #16a34a;
+  --color-green-700: #166534;
+  --color-green-800: #14532d;
+
+  --color-bg-muted-alt: #f4f4f4;
+  --width-container:1280px;
+
+  --color-bg-page: #fff;
+}
+
+.btn-group {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  color: #fff;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background 0.22s ease,
+    transform 0.15s ease;
+  letter-spacing: 0.2px;
+}
+
+.btn-primary:hover {
+  background: var(--color-primary-dark);
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--color-primary);
+  border: 1.5px solid var(--color-primary);
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background 0.22s ease,
+    color 0.22s ease,
+    transform 0.15s ease;
+  letter-spacing: 0.2px;
+}
+
+.btn-outline:hover {
+  background: var(--color-primary);
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 560px) {
+  .btn-group {
+    flex-direction: column;
+  }
+
+  .btn-primary,
+  .btn-outline {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@tailwind utilities;
